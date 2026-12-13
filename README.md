@@ -17,7 +17,7 @@ Talk to your phone in Bangla or English. Nir can call, text, set reminders, trac
 
 ## ✨ Overview
 
-**Nir Assistant** is an open-source, native Android voice assistant built with Kotlin and Jetpack Compose. It uses the **Gemini API** (bring your own key) for chat, tool calling and real-time voice, and is designed first for Bengali speakers — the UI defaults to Bangla and the wake phrase works in both Bangla and English.
+**Nir Assistant** is a native Android voice assistant built with Kotlin and Jetpack Compose. It uses the **Gemini API** (bring your own key) for chat, tool calling and real-time voice, and is designed first for Bengali speakers — the UI defaults to Bangla and the wake phrase works in both Bangla and English.
 
 > Say **“হেই নির”** or **“Hey Nir”** and the assistant pops up, ready to listen.
 
@@ -54,64 +54,25 @@ Talk to your phone in Bangla or English. Nir can call, text, set reminders, trac
 - Animated glowing orb, wallpaper-style backgrounds, adjustable text size & motion
 - Home-screen **widget**, **Quick Settings tile** and **launcher shortcuts**
 - Share text from any app straight to Nir
-- In-app **update checker** (GitHub Releases)
+- In-app **update checker**
 
 ## 🧱 Tech stack
 
 | Layer | Technology |
 |---|---|
-| Language | Kotlin 100% |
+| Language | Kotlin |
 | UI | Jetpack Compose, Material 3 |
 | Local data | Room (SQLite), SharedPreferences |
-| Networking | OkHttp 4 (REST, SSE streaming, WebSocket) |
+| Networking | OkHttp (REST, SSE streaming, WebSocket) |
 | AI | Google Gemini API (text + Live audio) |
 | Async | Kotlin Coroutines / Flow |
 | Security | AES encryption with Android Keystore for API keys |
-| Build | Gradle (Kotlin DSL), KSP |
 
-**Min SDK** 26 (Android 8.0) · **Target / Compile SDK** 35 · **Java** 17
+**Min SDK** 26 (Android 8.0) · **Target SDK** 35
 
-## 📂 Project structure
+## 🔑 API key
 
-```
-app/src/main/java/com/nhtechinfo/nirassistant/
-├── ai/          # GeminiEngine, AIController, tool dispatcher, backup engine
-├── voice/       # Live client, speech input/output, audio recorder & player
-├── tools/       # Tools Nir can call (device, phone, web, expenses, memory…)
-├── service/     # Wake-word, accessibility, notification listener, reminders, widget
-├── data/        # Room database, DAOs, preferences, repository
-├── ui/          # Compose screens, components, theme, view-model
-├── domain/      # Models
-├── di/          # Dependency wiring
-└── util/        # Helpers, update checker
-```
-
-## ⚙️ Getting started
-
-### Prerequisites
-- Android Studio (latest stable) with Android SDK 35
-- JDK 17
-- A free **Gemini API key** from [Google AI Studio](https://aistudio.google.com/apikey)
-
-### Build & run
-
-```bash
-git clone https://github.com/nhtechinfobd/NirAssistant.git
-cd NirAssistant
-./gradlew assembleDebug
-```
-
-Or open the folder in Android Studio and press **Run ▶**.
-
-Install the APK from `app/build/outputs/apk/debug/`.
-
-### First launch
-1. Complete the short onboarding (choose character, persona, enrol your voice).
-2. Open **Settings → Gemini API key** and paste your key.
-3. Grant the permissions you want Nir to use (microphone, contacts, etc.).
-4. Tap the orb and start talking.
-
-> 💡 **No API key is bundled in this repo.** Each user adds their own key in Settings; it is stored encrypted using the Android Keystore.
+Nir needs your own free **Gemini API key** from [Google AI Studio](https://aistudio.google.com/apikey). You add it inside the app under **Settings**, and it is stored encrypted using the Android Keystore. No key is bundled with the app.
 
 ## 🔐 Permissions & privacy
 
@@ -137,27 +98,11 @@ Nir is powerful, so it asks for a lot. Every permission is used only for the mat
 - Chat history, memories and expenses are stored **locally on your device**; backups are disabled.
 - Always-on wake-word listening uses extra battery. You can turn it off in Settings.
 
-## 🗺️ Roadmap
-- [ ] Offline wake-word engine
-- [ ] More languages
-- [ ] Plugin system for custom tools
-- [ ] Wear OS companion
-
-## 🤝 Contributing
-
-Contributions are welcome!
-
-1. Fork the repo
-2. Create a branch: `git checkout -b feature/my-feature`
-3. Commit: `git commit -m "Add my feature"`
-4. Push: `git push origin feature/my-feature`
-5. Open a Pull Request
-
-Adding a new tool is easy: create a class implementing `Tool` in `tools/` and register it in `ToolRegistry.kt`.
-
 ## 📄 License
 
 Released under the **MIT License** — see [LICENSE](LICENSE) for details.
+
+> ℹ️ This repository currently contains the project description only. Source code is not published here yet.
 
 ## 🙏 Acknowledgements
 - [Google Gemini](https://ai.google.dev/) for the AI backbone
@@ -168,17 +113,13 @@ Released under the **MIT License** — see [LICENSE](LICENSE) for details.
 <details>
 <summary><b>🇧🇩 বাংলায় সংক্ষেপে</b></summary>
 
-**Nir Assistant** হলো Android-এর জন্য একটি ওপেন-সোর্স, বাংলা-ফার্স্ট ভয়েস AI অ্যাসিস্ট্যান্ট। এটি Google Gemini ব্যবহার করে। “হেই নির” বললেই অ্যাসিস্ট্যান্ট চালু হয়।
+**Nir Assistant** হলো Android-এর জন্য একটি বাংলা-ফার্স্ট ভয়েস AI অ্যাসিস্ট্যান্ট। এটি Google Gemini ব্যবহার করে। “হেই নির” বললেই অ্যাসিস্ট্যান্ট চালু হয়।
 
 **কী কী করতে পারে:** কল ও SMS করা, WhatsApp মেসেজ, অ্যালার্ম/টাইমার/রিমাইন্ডার, ক্যালেন্ডার ইভেন্ট, খরচের হিসাব, অ্যাপ খোলা, স্ক্রিন কন্ট্রোল, ক্যামেরা, ওয়েব সার্চ, আবহাওয়া, নোটিফিকেশন পড়া এবং আপনার তথ্য মনে রাখা।
 
-**ব্যবহার করার নিয়ম:**
-1. প্রজেক্ট ক্লোন করে Android Studio-তে খুলুন।
-2. [Google AI Studio](https://aistudio.google.com/apikey) থেকে Gemini API key নিন।
-3. অ্যাপের Settings-এ key দিন।
-4. অর্ব (orb) ট্যাপ করে কথা বলুন।
+**API key:** [Google AI Studio](https://aistudio.google.com/apikey) থেকে নিজের Gemini API key নিয়ে অ্যাপের Settings-এ দিতে হয়।
 
-**লাইসেন্স:** MIT — ফ্রি ব্যবহার, পরিবর্তন ও বিতরণ করা যাবে।
+**লাইসেন্স:** MIT
 
 </details>
 
