@@ -8,7 +8,7 @@ Talk to your phone in Bangla or English. Nir can call, text, set reminders, trac
 
 ![Platform](https://img.shields.io/badge/platform-Android%208.0%2B-3DDC84?logo=android&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/Kotlin-Jetpack%20Compose-7F52FF?logo=kotlin&logoColor=white)
-![Version](https://img.shields.io/badge/version-2.1-blue)
+![Version](https://img.shields.io/badge/version-2.3.5-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
 </div>
@@ -19,14 +19,24 @@ Talk to your phone in Bangla or English. Nir can call, text, set reminders, trac
 
 **Nir Assistant** is a native Android voice assistant built with Kotlin and Jetpack Compose. It uses the **Gemini API** (bring your own key) for chat, tool calling and real-time voice, and is designed first for Bengali speakers — the UI defaults to Bangla and the wake phrase works in both Bangla and English.
 
-> Say **“হেই নির”** or **“Hey Nir”** and the assistant pops up, ready to listen.
+> Say **“Hey Nir”** or **“আসসালামু আলাইকুম”** and the assistant pops up, ready to listen.
+
+## 🆕 What's new in v2.3.5
+
+- Multiple tasks in one voice command
+- Three permission modes
+- Voice yes/no approval for sensitive actions
+- Double-press volume-up to open the popup
+- Say "বাই / বিদায়" to close the popup
+- Update-check button on the About page
+- Notifications no longer show the speech Nir heard
 
 ## 🚀 Features
 
 ### 🎙️ Voice & conversation
 - **Live voice mode** – real-time, low-latency conversation over Gemini's Live (WebSocket) API
 - **Classic mode** – speech-to-text → Gemini → text-to-speech
-- **Wake word** – hands-free activation with *হেই নির / ওকে নির / হ্যালো নির / Hey Nir / OK Nir*
+- **Wake word** – hands-free activation with *Hi Nir / Hey Nir / Hello Nir / আসসালামু আলাইকুম / "তুমি কি শুনতে পাচ্ছ"*
 - **Streaming chat** with Markdown rendering and saved chat history
 - **Persistent memory** – Nir can remember and forget facts about you
 - **Personas** – Friendly, Focused, Balanced and Playful personalities
@@ -39,7 +49,7 @@ Talk to your phone in Bangla or English. Nir can call, text, set reminders, trac
 | Category | What Nir can do |
 |---|---|
 | 📞 Communication | Make direct calls, send SMS, WhatsApp messages & calls, send email, search contacts, read SMS and call log |
-| ⏰ Productivity | Alarms, timers, reminders, calendar events, morning briefing |
+| ⏰ Productivity | Alarms, timers, reminders, calendar events, morning, noon and night briefings with the day's transaction summary and local weather |
 | 💸 Expenses | Add expenses by voice, view summaries, sync |
 | 📱 Phone control | Open apps, toggle torch, volume, brightness, Do Not Disturb, connectivity panels, media control |
 | 🖥️ Screen control | Read what's on screen, tap/scroll/type via the Accessibility Service, take screenshots |
@@ -113,7 +123,7 @@ Released under the **MIT License** — see [LICENSE](LICENSE) for details.
 <details>
 <summary><b>🇧🇩 বাংলায় সংক্ষেপে</b></summary>
 
-**Nir Assistant** হলো Android-এর জন্য একটি বাংলা-ফার্স্ট ভয়েস AI অ্যাসিস্ট্যান্ট। এটি Google Gemini ব্যবহার করে। “হেই নির” বললেই অ্যাসিস্ট্যান্ট চালু হয়।
+**Nir Assistant** হলো Android-এর জন্য একটি বাংলা-ফার্স্ট ভয়েস AI অ্যাসিস্ট্যান্ট। এটি Google Gemini ব্যবহার করে। “Hi Nir”, “Hey Nir”, “Hello Nir”, “আসসালামু আলাইকুম” বা “তুমি কি শুনতে পাচ্ছ” বললেই অ্যাসিস্ট্যান্ট চালু হয়।
 
 **কী কী করতে পারে:** কল ও SMS করা, WhatsApp মেসেজ, অ্যালার্ম/টাইমার/রিমাইন্ডার, ক্যালেন্ডার ইভেন্ট, খরচের হিসাব, অ্যাপ খোলা, স্ক্রিন কন্ট্রোল, ক্যামেরা, ওয়েব সার্চ, আবহাওয়া, নোটিফিকেশন পড়া এবং আপনার তথ্য মনে রাখা।
 
