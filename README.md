@@ -8,7 +8,7 @@ Talk to your phone in Bangla or English. Nir can call, text, set reminders, trac
 
 ![Platform](https://img.shields.io/badge/platform-Android%208.0%2B-3DDC84?logo=android&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/Kotlin-Jetpack%20Compose-7F52FF?logo=kotlin&logoColor=white)
-![Version](https://img.shields.io/badge/version-2.3.5-blue)
+![Version](https://img.shields.io/badge/version-2.3.6-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
 </div>
@@ -21,15 +21,16 @@ Talk to your phone in Bangla or English. Nir can call, text, set reminders, trac
 
 > Say **“Hey Nir”** or **“আসসালামু আলাইকুম”** and the assistant pops up, ready to listen.
 
-## 🆕 What's new in v2.3.5
+## 🆕 What's new in v2.3.6
 
-- Multiple tasks in one voice command
-- Three permission modes
-- Voice yes/no approval for sensitive actions
-- Double-press volume-up to open the popup
-- Say "বাই / বিদায়" to close the popup
-- Update-check button on the About page
-- Notifications no longer show the speech Nir heard
+- ✨ Redesigned briefing — colourful cards, new header and 3D icons, compact layout
+- Bengali date and Bangabda calendar with a swap button
+- Weather condition and rain probability in the briefing
+- Important news and a daily inspiration in the briefing
+- ✅ Today's plan — add tasks, mark done or important, delete, progress tracking, add from reminders
+- 🎂 Birthday reminders — tell Nir by voice or chat; reminded the day before and at 9 AM on the day, every year
+- 🎙️ Better Bangla speech recognition and standard Bangla replies
+- 🛠️ Fixed alarms not being set
 
 ## 🚀 Features
 
@@ -49,7 +50,7 @@ Talk to your phone in Bangla or English. Nir can call, text, set reminders, trac
 | Category | What Nir can do |
 |---|---|
 | 📞 Communication | Make direct calls, send SMS, WhatsApp messages & calls, send email, search contacts, read SMS and call log |
-| ⏰ Productivity | Alarms, timers, reminders, calendar events, morning, noon and night briefings with the day's transaction summary and local weather |
+| ⏰ Productivity | Alarms, timers, reminders, calendar events, today's task plan, birthday reminders, morning, noon and night briefings with the day's transaction summary and local weather |
 | 💸 Expenses | Add expenses by voice, view summaries, sync |
 | 📱 Phone control | Open apps, toggle torch, volume, brightness, Do Not Disturb, connectivity panels, media control |
 | 🖥️ Screen control | Read what's on screen, tap/scroll/type via the Accessibility Service, take screenshots |
